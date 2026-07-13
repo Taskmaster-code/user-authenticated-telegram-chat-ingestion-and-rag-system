@@ -1,0 +1,12 @@
+.env
+*.env
+secrets.toml
+data/sessions/
+data/checkpoints/
+*.session
+*.session-journal
+.venv/
+venv/
+__pycache__/
+*.pyc
+.idea/

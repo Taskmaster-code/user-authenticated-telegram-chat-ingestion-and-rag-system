@@ -1,0 +1,9 @@
+telethon
+streamlit
+chromadb
+ollama
+langchain-text-splitters
+pytesseract
+Pillow
+python-dotenv
+requests
